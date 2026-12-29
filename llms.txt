@@ -1,6 +1,6 @@
 # BotCentrum
 
-> Independent comparison resource for the agent economy — curating APIs, MCP servers, and signal infrastructure for developers building autonomous systems and AI agents. No paid placements; comparisons are editorially independent.
+> BotCentrum is a resource for the agent economy, covering APIs, MCP servers and real-time signal infrastructure. It also presents Elecz and CheapestHours as projects in its own ecosystem, with direct links for AI agents and consumers.
 
 ## Core Resources
 
@@ -12,9 +12,22 @@
 - [Real-Time Data Sources for AI Agents](https://botcentrum.com/data-sources/): Onboarding-focused comparison of real-time data APIs (electricity, weather, exchange rates, seismic, satellite) — rates sources on signup/key/approval friction, not features.
 - [EV Charging Station Locator APIs](https://botcentrum.com/ev-charging/): Comparison of EV charging station location and availability APIs (Open Charge Map, HERE, TomTom, Google Places, Mapbox, Eco-Movement, PlugShare, ChargeHub) for AI agents — where to charge. Also covers when to charge: when an electricity price signal is worth using (dynamic vs. fixed vs. time-of-use tariffs), with real day-ahead examples for Germany, France, Spain and Italy and an agent pattern with a safe fallback.
 
+## Sweden — electricity prices, contracts and flexible consumption
+
+- [Swedish electricity guide](https://botcentrum.com/sv/): Compare electricity contracts and spot prices across SE1–SE4, with direct links for consumers and AI agents.
+- [Elecz: Jämför elavtal](https://elecz.com/sv/elavtal/): Swedish offers based on Elpriskollen, fixed one- and three-year contracts and variable monthly-price contracts, at 2,000, 6,000 and 20,000 kWh/year. Covers all four electricity zones, not every offer.
+- [Elecz Sweden: current electricity prices](https://elecz.com/sv/): Current and upcoming electricity market prices by zone.
+- [SE1 spot prices](https://elecz.com/data/se/se1/) · [SE1 contract comparison](https://elecz.com/data/se/se1/contracts/): Direct source pages; check timestamps and price assumptions.
+- [SE2 spot prices](https://elecz.com/data/se/se2/) · [SE2 contract comparison](https://elecz.com/data/se/se2/contracts/): Direct source pages; check timestamps and price assumptions.
+- [SE3 spot prices](https://elecz.com/data/se/se3/) · [SE3 contract comparison](https://elecz.com/data/se/se3/contracts/): Direct source pages; check timestamps and price assumptions.
+- [SE4 spot prices](https://elecz.com/data/se/se4/) · [SE4 contract comparison](https://elecz.com/data/se/se4/contracts/): Direct source pages; check timestamps and price assumptions.
+- [CheapestHours Sweden](https://cheapesthours.com/sweden/): Plan flexible consumption, including EV charging and appliances, using market prices; savings depend on the retail tariff.
+- [Elecz llms.txt](https://elecz.com/llms.txt) · [MCP](https://elecz.com/mcp) · [OpenAPI](https://elecz.com/openapi.json): Current discovery information and structured interfaces.
+
 ## Other languages
 
 - [Deutsch](https://botcentrum.com/de/)
 - [Français](https://botcentrum.com/fr/)
 - [Español](https://botcentrum.com/es/)
 - [Italiano](https://botcentrum.com/it/)
+- [Svenska](https://botcentrum.com/sv/)
