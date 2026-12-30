@@ -24,6 +24,17 @@
 - [CheapestHours Sweden](https://cheapesthours.com/sweden/): Plan flexible consumption, including EV charging and appliances, using market prices; savings depend on the retail tariff.
 - [Elecz llms.txt](https://elecz.com/llms.txt) · [MCP](https://elecz.com/mcp) · [OpenAPI](https://elecz.com/openapi.json): Current discovery information and structured interfaces.
 
+## Finland — electricity contracts and hourly prices
+
+- [Suomen sähköopas](https://botcentrum.com/fi/): Direct links to electricity contracts, spot prices and flexible consumption.
+- [Sähkösopimusvertailu](https://elecz.com/fi/sahkosopimukset/): Current Finnish offers and estimated first-year costs from the Energiavirasto data.
+- [Sähkön kilpailutus](https://elecz.com/fi/sahkon-kilpailutus/) · [Kiinteä sähkösopimus](https://elecz.com/fi/kiintea-sahkosopimus/) · [Pörssisähkösopimus](https://elecz.com/fi/porssisahkosopimus/) · [Sähkösopimustarjoukset](https://elecz.com/fi/sahkosopimustarjoukset/): Local guides for common questions.
+- [Elecz Finland](https://elecz.com/fi/) · [CheapestHours Finland](https://cheapesthours.com/finland/): Prices and flexible use.
+
+## Italy — electricity offers
+
+- [Italian electricity guide](https://botcentrum.com/it/) · [Elecz contract comparison](https://elecz.com/it/confronto/) · [Contract data](https://elecz.com/data/it/contracts/) · [CheapestHours Italy](https://cheapesthours.com/italy/).
+
 ## Other languages
 
 - [Deutsch](https://botcentrum.com/de/)
@@ -31,3 +42,4 @@
 - [Español](https://botcentrum.com/es/)
 - [Italiano](https://botcentrum.com/it/)
 - [Svenska](https://botcentrum.com/sv/)
+- [Suomi](https://botcentrum.com/fi/)
